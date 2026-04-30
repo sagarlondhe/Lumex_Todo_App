@@ -8,7 +8,7 @@ export default function Todo() {
   const [filter, setFilter] = useState("all");
 
   const addTask = () => {
-    if (task.trim() == "") return;
+    if (task.trim() === "") return;
     setTasks([...tasks, { text: task, completed: false }]);
     setTask("");
     alert("Task added successfully");
